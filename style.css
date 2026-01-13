@@ -1,0 +1,80 @@
+/* GLOBAL RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER (ID = unique) */
+#main-header {
+  background-color: #222;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+/* NAVBAR (class = reusable) */
+.navbar {
+  background-color: #363333;
+  
+}
+.navbar a,
+ .navbar a:link {
+  color: rgba(218, 226, 230, 0.726);
+  text-decoration: none;
+  padding: 10px 15px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar a:hover {
+  background-color: #666;
+  color: #fff;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  /* flex-direction: column; */
+  gap: 20px;
+  padding: 10px;
+  margin: 0;
+  justify-content: center;
+}
+
+.nav-item a {
+  color: white;
+  text-decoration: none;
+}
+
+/* MAIN CONTENT */
+#main-content {
+  padding: 20px;
+}
+
+/* SECTIONS (GLOBAL CLASS) */
+.section {
+  margin-bottom: 30px;
+}
+
+/* TEXT STYLES */
+.section-title {
+  color: #333;
+}
+
+.text {
+  color: #555;
+}
+
+/* ARTICLE CARDS */
+.card {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin-top: 10px;
+}
+
+/* FOOTER */
+#main-footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 10px;
+}
