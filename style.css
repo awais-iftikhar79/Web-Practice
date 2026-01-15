@@ -30,6 +30,14 @@ body {
   color: #fff;
 }
 
+.nav-item a.active {
+  background-color: #222;
+  color: white;
+  border-radius: 4px;
+}
+
+
+
 .nav-list {
   list-style: none;
   display: flex;
